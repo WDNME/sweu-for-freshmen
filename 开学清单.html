@@ -1,0 +1,1843 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>西南财经大学 · 大一新生开学物品清单</title>
+<style>
+:root{
+  /* 西南财经大学标准校色：海蓝 + 纯白 */
+  --swufe-blue:#005AA0;
+  --swufe-blue-deep:#003D6E;
+  --swufe-blue-light:#1E7BB8;
+  --swufe-blue-soft:#E6F0F8;
+  --swufe-gold:#C9A961;
+  --swufe-gold-soft:#F5EDD8;
+  --bg:#F4F7FB;
+  --bg-paper:#FAFBFD;
+  --card:#FFFFFF;
+  --text:#1A2B3C;
+  --text-sub:#5A6B7D;
+  --text-light:#8A99A8;
+  --border:#E3E9F0;
+  --border-soft:#EEF2F7;
+  --shadow-sm:0 1px 3px rgba(0,90,160,.06);
+  --shadow:0 4px 16px rgba(0,90,160,.08);
+  --shadow-lg:0 8px 28px rgba(0,90,160,.12);
+  --shadow-blue:0 6px 20px rgba(0,90,160,.22);
+  --radius:14px;
+  --radius-sm:8px;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(0,90,160,.04) 0, transparent 32%),
+    radial-gradient(circle at 88% 92%, rgba(201,169,97,.05) 0, transparent 32%);
+  background-attachment:fixed;
+}
+
+/* ========== 顶部标题栏 ========== */
+.header{
+  background:
+    linear-gradient(135deg, var(--swufe-blue-deep) 0%, var(--swufe-blue) 55%, var(--swufe-blue-light) 100%);
+  color:#fff;
+  padding:0 0 22px;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 6px 24px rgba(0,61,110,.25);
+}
+.header::before{
+  content:'';
+  position:absolute;
+  top:-60px;right:-60px;
+  width:260px;height:260px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(255,255,255,.10) 0%, transparent 70%);
+}
+.header::after{
+  content:'';
+  position:absolute;
+  bottom:-80px;left:-40px;
+  width:220px;height:220px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(201,169,97,.12) 0%, transparent 70%);
+}
+.header-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 18px 10px;
+  position:relative;
+  z-index:2;
+  border-bottom:1px solid rgba(255,255,255,.15);
+}
+.header-brand{display:flex;align-items:center;gap:10px}
+.crest{
+  width:38px;height:38px;flex-shrink:0;object-fit:contain;
+  background:#fff;border-radius:50%;padding:3px;
+  box-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+.brand-text{font-size:12px;letter-spacing:1px;opacity:.92;font-weight:500}
+.header-motto{
+  font-size:11px;
+  letter-spacing:3px;
+  opacity:.85;
+  font-weight:500;
+}
+.header-main{
+  text-align:center;
+  padding:18px 18px 0;
+  position:relative;
+  z-index:2;
+}
+.crest-large{
+  width:80px;height:80px;
+  margin:0 auto 12px;
+  display:block;
+  object-fit:contain;
+  background:#fff;border-radius:50%;padding:6px;
+  box-shadow:0 6px 18px rgba(0,0,0,.3);
+}
+.header-main h1{
+  font-size:21px;
+  font-weight:600;
+  letter-spacing:1px;
+  margin-bottom:4px;
+  text-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+.header-main .sub{
+  font-size:13px;
+  opacity:.92;
+  margin-bottom:8px;
+}
+.header-main .route{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:rgba(255,255,255,.14);
+  backdrop-filter:blur(6px);
+  padding:6px 16px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:500;
+  border:1px solid rgba(255,255,255,.2);
+}
+.route-arrow{opacity:.8}
+.date-row{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin-top:12px;
+  flex-wrap:wrap;
+}
+.countdown{
+  background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.25);
+  padding:5px 14px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:500;
+  backdrop-filter:blur(6px);
+}
+.today-date{font-size:12px;opacity:.85;align-self:center}
+
+/* ========== 通知栏 ========== */
+.notice-bar{
+  background:linear-gradient(90deg, var(--swufe-gold-soft), #FBF7EB);
+  border-left:4px solid var(--swufe-gold);
+  padding:10px 16px;
+  font-size:12px;
+  color:#7A5B1F;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.notice-bar strong{color:#5C4214}
+
+/* ========== 主容器 ========== */
+.container{padding:14px 14px 110px;max-width:820px;margin:0 auto}
+
+/* ========== 信息卡片 ========== */
+.info-grid{display:grid;gap:12px;margin-bottom:14px}
+@media(min-width:640px){.info-grid{grid-template-columns:1fr 1fr}}
+.info-card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:16px;
+  box-shadow:var(--shadow);
+  position:relative;
+  overflow:hidden;
+  border:1px solid var(--border-soft);
+}
+.info-card::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;
+  width:4px;height:100%;
+  background:var(--swufe-blue);
+}
+.info-card.gold::before{background:var(--swufe-gold)}
+.info-card h3{
+  font-size:13px;
+  color:var(--swufe-blue);
+  margin-bottom:10px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-weight:600;
+  letter-spacing:.5px;
+}
+.info-card.gold h3{color:#8A6A24}
+.info-card .label{font-size:11px;color:var(--text-light);font-weight:400;margin-left:auto}
+.address-box{
+  background:linear-gradient(135deg, var(--swufe-blue-soft), #F0F6FB);
+  padding:14px;
+  border-radius:var(--radius-sm);
+  font-size:13px;
+  margin-top:6px;
+  cursor:pointer;
+  border:1px dashed var(--swufe-blue-light);
+  transition:all .25s;
+  position:relative;
+  color:var(--text);
+  line-height:1.8;
+}
+.address-box:active{transform:scale(.98)}
+.address-box:hover{border-style:solid;box-shadow:0 4px 12px rgba(0,90,160,.12)}
+.address-box .copy-icon{
+  position:absolute;
+  top:10px;right:12px;
+  font-size:11px;
+  color:var(--swufe-blue);
+  opacity:.6;
+}
+.address-box.copied{
+  background:linear-gradient(135deg, #E8F5E9, #F1F8F1);
+  border-color:#4CAF50;
+  border-style:solid;
+}
+.address-box.copied .copy-icon{opacity:1}
+.address-box.copied .copy-icon::after{content:' ✓ 已复制';color:#2E7D32}
+.reminders{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.reminder-item{
+  display:flex;
+  align-items:flex-start;
+  gap:8px;
+  font-size:13px;
+  color:var(--text-sub);
+  padding:8px 10px;
+  background:var(--bg-paper);
+  border-radius:var(--radius-sm);
+  border:1px solid var(--border-soft);
+}
+.reminder-icon{
+  width:20px;height:20px;
+  border-radius:50%;
+  background:var(--swufe-gold-soft);
+  color:var(--swufe-gold);
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;flex-shrink:0;
+  margin-top:1px;
+}
+.reminder-item strong{color:var(--swufe-blue-deep);font-weight:600}
+
+/* ========== 进度统计 ========== */
+.progress-section{margin-bottom:14px}
+.progress-card{
+  background:linear-gradient(135deg, var(--card) 0%, #F8FBFE 100%);
+  border-radius:var(--radius);
+  padding:20px 18px;
+  box-shadow:var(--shadow);
+  border:1px solid var(--border-soft);
+  position:relative;
+  overflow:hidden;
+}
+.progress-card::after{
+  content:'';
+  position:absolute;
+  top:-40px;right:-40px;
+  width:160px;height:160px;
+  background:radial-gradient(circle, rgba(0,90,160,.05) 0%, transparent 70%);
+}
+.progress-row{display:flex;align-items:center;gap:20px;position:relative;z-index:1}
+.ring-wrap{position:relative;width:96px;height:96px;flex-shrink:0}
+.ring-svg{transform:rotate(-90deg)}
+.ring-bg{fill:none;stroke:var(--border-soft);stroke-width:7}
+.ring-fg{
+  fill:none;
+  stroke:url(#ringGrad);
+  stroke-width:7;
+  stroke-linecap:round;
+  transition:stroke-dashoffset .6s cubic-bezier(.4,0,.2,1);
+  filter:drop-shadow(0 2px 4px rgba(0,90,160,.2));
+}
+.ring-text{
+  position:absolute;
+  top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  text-align:center;
+}
+.ring-percent{
+  font-size:20px;
+  font-weight:700;
+  color:var(--swufe-blue);
+  letter-spacing:.5px;
+}
+.ring-label{font-size:10px;color:var(--text-light);margin-top:1px}
+.stats{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.stat-item{
+  text-align:center;
+  padding:8px 4px;
+  background:var(--bg-paper);
+  border-radius:var(--radius-sm);
+  border:1px solid var(--border-soft);
+}
+.stat-num{font-size:19px;font-weight:700;color:var(--swufe-blue);line-height:1.2}
+.stat-num.done{color:#2E7D32}
+.stat-num.left{color:#E67E22}
+.stat-label{font-size:10px;color:var(--text-light);margin-top:3px;letter-spacing:.5px}
+.celebrate{
+  background:linear-gradient(135deg, #2E7D32, #43A047);
+  color:#fff;
+  padding:12px;
+  border-radius:var(--radius-sm);
+  text-align:center;
+  font-size:14px;
+  font-weight:500;
+  margin-top:14px;
+  display:none;
+  box-shadow:0 4px 12px rgba(46,125,50,.3);
+}
+.celebrate.show{display:block;animation:popIn .5s cubic-bezier(.34,1.56,.64,1)}
+@keyframes popIn{0%{transform:scale(.7);opacity:0}100%{transform:scale(1);opacity:1}}
+
+/* ========== 筛选工具栏 ========== */
+.toolbar{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:14px;
+  margin-bottom:14px;
+  box-shadow:var(--shadow-sm);
+  border:1px solid var(--border-soft);
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+.toolbar-label{
+  font-size:11px;
+  color:var(--text-light);
+  font-weight:600;
+  letter-spacing:1px;
+  margin-bottom:7px;
+  text-transform:uppercase;
+}
+.toolbar-label:not(:first-child){margin-top:10px}
+.toolbar-row{display:flex;gap:7px;flex-wrap:wrap}
+.chip{
+  padding:6px 14px;
+  border-radius:20px;
+  background:var(--bg-paper);
+  border:1px solid var(--border);
+  font-size:12px;
+  color:var(--text-sub);
+  cursor:pointer;
+  transition:all .2s;
+  white-space:nowrap;
+  font-weight:500;
+}
+.chip:hover{border-color:var(--swufe-blue-light);color:var(--swufe-blue)}
+.chip.active{
+  background:var(--swufe-blue);
+  color:#fff;
+  border-color:var(--swufe-blue);
+  box-shadow:0 3px 8px rgba(0,90,160,.25);
+}
+.chip.prio-high.active{background:#D32F2F;border-color:#D32F2F;box-shadow:0 3px 8px rgba(211,47,47,.25)}
+.chip.prio-mid.active{background:#F57C00;border-color:#F57C00;box-shadow:0 3px 8px rgba(245,124,0,.25)}
+.chip.prio-low.active{background:#757575;border-color:#757575;box-shadow:0 3px 8px rgba(117,117,117,.25)}
+
+/* ========== 分类清单 ========== */
+.checklist{display:flex;flex-direction:column;gap:12px}
+.category{
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  border:1px solid var(--border-soft);
+  transition:box-shadow .25s;
+}
+.category.open{box-shadow:var(--shadow-lg)}
+.cat-header{
+  padding:15px 18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  cursor:pointer;
+  user-select:none;
+  transition:background .2s;
+  background:linear-gradient(90deg, var(--card) 0%, var(--swufe-blue-soft) 200%);
+}
+.cat-header:active{background:var(--swufe-blue-soft)}
+.cat-left{display:flex;align-items:center;gap:12px;flex:1}
+.cat-icon{
+  width:34px;height:34px;
+  border-radius:9px;
+  background:linear-gradient(135deg, var(--swufe-blue), var(--swufe-blue-light));
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;
+  flex-shrink:0;
+  box-shadow:0 3px 8px rgba(0,90,160,.2);
+}
+.cat-name{font-size:15px;font-weight:600;color:var(--text)}
+.cat-sub{font-size:11px;color:var(--text-light);margin-top:1px}
+.cat-right{display:flex;align-items:center;gap:10px}
+.cat-progress-text{font-size:12px;color:var(--text-sub);font-weight:500}
+.cat-count{
+  font-size:11px;
+  color:var(--swufe-blue);
+  background:var(--swufe-blue-soft);
+  padding:3px 10px;
+  border-radius:10px;
+  font-weight:600;
+  min-width:38px;
+  text-align:center;
+}
+.cat-count.all-done{background:#E8F5E9;color:#2E7D32}
+.cat-arrow{
+  width:0;height:0;
+  border-left:5px solid var(--text-light);
+  border-top:4px solid transparent;
+  border-bottom:4px solid transparent;
+  transition:transform .3s ease;
+}
+.category.open .cat-arrow{transform:rotate(90deg)}
+.cat-body{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.category.open .cat-body{max-height:4000px}
+.items-list{padding:4px 14px 12px}
+.item{
+  display:flex;
+  align-items:flex-start;
+  gap:13px;
+  padding:13px 6px;
+  border-bottom:1px solid var(--border-soft);
+  transition:all .3s;
+  border-radius:var(--radius-sm);
+}
+.item:last-child{border-bottom:none}
+.item:active{background:var(--bg-paper)}
+.item.completed{opacity:.55}
+.item.completed .item-name{text-decoration:line-through;color:var(--text-light)}
+.item.completed .item-reason{text-decoration:line-through}
+.checkbox{
+  width:24px;height:24px;
+  border:2px solid var(--border);
+  border-radius:50%;
+  flex-shrink:0;
+  cursor:pointer;
+  position:relative;
+  transition:all .25s cubic-bezier(.34,1.56,.64,1);
+  margin-top:1px;
+  background:#fff;
+}
+.checkbox:active{transform:scale(.8)}
+.item.completed .checkbox{
+  background:linear-gradient(135deg, var(--swufe-blue), var(--swufe-blue-light));
+  border-color:var(--swufe-blue);
+  box-shadow:0 3px 8px rgba(0,90,160,.3);
+}
+.checkbox::after{
+  content:'';
+  position:absolute;
+  top:4px;left:7px;
+  width:6px;height:11px;
+  border:solid #fff;
+  border-width:0 2.5px 2.5px 0;
+  transform:rotate(45deg) scale(0);
+  transition:transform .2s cubic-bezier(.34,1.56,.64,1);
+}
+.item.completed .checkbox::after{transform:rotate(45deg) scale(1)}
+.item-content{flex:1;min-width:0}
+.item-name{font-size:14px;font-weight:600;color:var(--text);transition:all .25s}
+.item-meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tag{
+  font-size:10.5px;
+  padding:2px 8px;
+  border-radius:10px;
+  font-weight:500;
+  display:inline-flex;
+  align-items:center;
+  gap:3px;
+  letter-spacing:.3px;
+}
+.tag-carry{background:var(--swufe-blue-soft);color:var(--swufe-blue-deep);border:1px solid rgba(0,90,160,.15)}
+.tag-buy{background:#E8F5E9;color:#1B5E20;border:1px solid rgba(46,125,50,.15)}
+.tag-ship{background:#F3E5F5;color:#6A1B9A;border:1px solid rgba(106,27,154,.15)}
+.tag-caution{background:#FFF3E0;color:#E65100;border:1px solid rgba(230,81,0,.15)}
+.tag-high{background:#FFEBEE;color:#C62828;border:1px solid rgba(198,40,40,.15)}
+.tag-mid{background:#FFF8E1;color:#E65100;border:1px solid rgba(230,81,0,.15)}
+.tag-low{background:#F5F5F5;color:#616161;border:1px solid rgba(97,97,97,.15)}
+.item-reason{
+  font-size:12px;
+  color:var(--text-sub);
+  margin-top:5px;
+  line-height:1.5;
+}
+.item-note{
+  width:100%;
+  margin-top:7px;
+  padding:7px 10px;
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  font-size:12px;
+  color:var(--text);
+  background:var(--bg-paper);
+  font-family:inherit;
+  transition:all .2s;
+}
+.item-note:focus{
+  outline:none;
+  border-color:var(--swufe-blue-light);
+  background:#fff;
+  box-shadow:0 0 0 3px rgba(0,90,160,.08);
+}
+.item-note::placeholder{color:var(--text-light)}
+.empty-filter{
+  padding:24px;
+  text-align:center;
+  color:var(--text-light);
+  font-size:13px;
+  display:none;
+}
+.empty-filter.show{display:block}
+
+/* ========== 侧边目录 ========== */
+.sidebar-toggle{
+  position:fixed;
+  top:12px;left:12px;
+  z-index:200;
+  width:42px;height:42px;
+  border-radius:10px;
+  background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.3);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  color:#fff;
+  cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  flex-direction:column;
+  gap:3px;
+  padding:0;
+  transition:all .25s;
+  box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+.sidebar-toggle:hover{background:rgba(255,255,255,.28);transform:scale(1.05)}
+.sidebar-toggle span{
+  display:block;
+  width:18px;height:2px;
+  background:#fff;
+  border-radius:1px;
+  transition:all .3s;
+}
+.sidebar-toggle.active span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.sidebar-toggle.active span:nth-child(2){opacity:0}
+.sidebar-toggle.active span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+.sidebar-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.4);
+  z-index:150;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .3s;
+}
+.sidebar-overlay.show{opacity:1;pointer-events:auto}
+
+.sidebar{
+  position:fixed;
+  top:0;left:0;
+  width:280px;
+  max-width:75vw;
+  height:100vh;
+  background:#fff;
+  z-index:180;
+  transform:translateX(-100%);
+  transition:transform .35s cubic-bezier(.4,0,.2,1);
+  box-shadow:4px 0 24px rgba(0,0,0,.12);
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+.sidebar.open{transform:translateX(0)}
+.sidebar-header{
+  padding:18px 18px 14px;
+  background:linear-gradient(135deg, var(--swufe-blue-deep), var(--swufe-blue));
+  color:#fff;
+  flex-shrink:0;
+}
+.sidebar-header h2{font-size:16px;font-weight:600;margin-bottom:4px}
+.sidebar-header p{font-size:12px;opacity:.85}
+.sidebar-crest{
+  width:32px;height:32px;margin-bottom:10px;
+  object-fit:contain;
+  background:#fff;border-radius:50%;padding:3px;
+  box-shadow:0 2px 6px rgba(0,0,0,.2);
+}
+.sidebar-body{
+  flex:1;
+  overflow-y:auto;
+  padding:10px 8px;
+}
+.sidebar-section-title{
+  font-size:11px;
+  color:var(--text-light);
+  font-weight:600;
+  letter-spacing:1px;
+  padding:10px 12px 6px;
+  text-transform:uppercase;
+}
+.sidebar-cat{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:all .2s;
+  font-size:14px;
+  color:var(--text);
+  margin-bottom:2px;
+}
+.sidebar-cat:hover{background:var(--swufe-blue-soft);color:var(--swufe-blue)}
+.sidebar-cat.active{background:var(--swufe-blue-soft);color:var(--swufe-blue);font-weight:600}
+.sidebar-cat-icon{
+  width:26px;height:26px;
+  border-radius:6px;
+  background:linear-gradient(135deg, var(--swufe-blue), var(--swufe-blue-light));
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;
+  flex-shrink:0;
+}
+.sidebar-cat-text{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sidebar-cat-progress{
+  font-size:11px;
+  color:var(--text-light);
+  font-weight:500;
+  flex-shrink:0;
+}
+.sidebar-cat-progress.done{color:#2E7D32}
+.sidebar-item{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:all .2s;
+  font-size:13px;
+  color:var(--text);
+  margin-bottom:2px;
+}
+.sidebar-item:hover{background:var(--swufe-blue-soft);color:var(--swufe-blue)}
+.sidebar-item .dot{
+  width:6px;height:6px;border-radius:50%;
+  background:var(--border);flex-shrink:0;
+}
+.sidebar-item.active{background:var(--swufe-blue-soft);color:var(--swufe-blue);font-weight:500}
+.sidebar-item.active .dot{background:var(--swufe-blue)}
+.sidebar-item.done{color:var(--text-light);text-decoration:line-through}
+.sidebar-item.done .dot{background:var(--swufe-gold)}
+.sidebar-footer{
+  padding:12px 16px;
+  border-top:1px solid var(--border-soft);
+  font-size:11px;
+  color:var(--text-light);
+  text-align:center;
+  flex-shrink:0;
+}
+
+/* ========== 网购到货备忘录 ========== */
+.memo-section{margin-top:14px}
+.memo-card{
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  border:1px solid var(--border-soft);
+  overflow:hidden;
+}
+.memo-header{
+  padding:15px 18px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  cursor:pointer;
+  background:linear-gradient(90deg, var(--card) 0%, var(--swufe-gold-soft) 220%);
+  border-bottom:1px solid var(--border-soft);
+  user-select:none;
+}
+.memo-header:active{background:var(--swufe-gold-soft)}
+.memo-icon{
+  width:34px;height:34px;
+  border-radius:9px;
+  background:linear-gradient(135deg, var(--swufe-gold), #D4B570);
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;
+  flex-shrink:0;
+  box-shadow:0 3px 8px rgba(201,169,97,.3);
+}
+.memo-title{font-size:15px;font-weight:600;color:var(--text)}
+.memo-sub{font-size:11px;color:var(--text-light);margin-top:1px}
+.memo-count{
+  margin-left:auto;
+  font-size:11px;
+  color:#8A6A24;
+  background:var(--swufe-gold-soft);
+  padding:3px 10px;
+  border-radius:10px;
+  font-weight:600;
+  min-width:42px;
+  text-align:center;
+}
+.memo-arrow{
+  width:0;height:0;
+  border-left:5px solid var(--text-light);
+  border-top:4px solid transparent;
+  border-bottom:4px solid transparent;
+  transition:transform .3s ease;
+}
+.memo-card.collapsed .memo-arrow{transform:rotate(-90deg)}
+.memo-card.collapsed .memo-body{display:none}
+.memo-body{padding:14px}
+.memo-form{
+  background:var(--bg-paper);
+  border-radius:var(--radius-sm);
+  padding:12px;
+  margin-bottom:12px;
+  border:1px solid var(--border-soft);
+}
+.memo-form-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.memo-form-row:last-child{margin-bottom:0}
+.memo-input,.memo-select{
+  padding:9px 10px;
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  font-size:13px;
+  font-family:inherit;
+  background:#fff;
+  color:var(--text);
+  transition:all .2s;
+}
+.memo-input:focus,.memo-select:focus{
+  outline:none;
+  border-color:var(--swufe-blue-light);
+  box-shadow:0 0 0 3px rgba(0,90,160,.08);
+}
+.memo-input.name{flex:1;min-width:140px}
+.memo-input.date{width:150px}
+.memo-select{width:120px}
+.memo-input.note{width:100%}
+.memo-add-btn{
+  width:100%;
+  padding:11px;
+  background:linear-gradient(135deg, var(--swufe-gold), #D4B570);
+  color:#fff;
+  border:none;
+  border-radius:var(--radius-sm);
+  font-size:13px;
+  font-weight:600;
+  cursor:pointer;
+  font-family:inherit;
+  transition:all .2s;
+  box-shadow:0 3px 8px rgba(201,169,97,.3);
+  letter-spacing:.5px;
+}
+.memo-add-btn:active{transform:scale(.98)}
+.memo-list{display:flex;flex-direction:column;gap:8px}
+.memo-item{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  padding:12px;
+  background:#fff;
+  border:1px solid var(--border-soft);
+  border-radius:var(--radius-sm);
+  transition:all .2s;
+  animation:fadeUp .3s ease both;
+}
+.memo-item.arrived{background:#F8FBF8;border-color:#C8E6C9}
+.memo-item-content{flex:1;min-width:0}
+.memo-item-name{font-size:14px;font-weight:600;color:var(--text)}
+.memo-item.arrived .memo-item-name{text-decoration:line-through;color:var(--text-light)}
+.memo-item-meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.memo-item-platform{font-size:10.5px;padding:2px 8px;border-radius:10px;background:var(--swufe-blue-soft);color:var(--swufe-blue-deep);font-weight:500;border:1px solid rgba(0,90,160,.12)}
+.memo-item-date{font-size:10.5px;padding:2px 8px;border-radius:10px;background:#F5F5F5;color:#616161;font-weight:500}
+.memo-item-status{font-size:10.5px;padding:2px 8px;border-radius:10px;font-weight:600}
+.memo-item-status.pending{background:#FFF8E1;color:#E65100;border:1px solid rgba(230,81,0,.15)}
+.memo-item-status.done{background:#E8F5E9;color:#2E7D32;border:1px solid rgba(46,125,50,.15)}
+.memo-item-note{font-size:12px;color:var(--text-sub);margin-top:5px;line-height:1.5;word-break:break-all}
+.memo-item-actions{display:flex;gap:6px;flex-shrink:0}
+.memo-action-btn{
+  width:30px;height:30px;
+  border:1px solid var(--border);
+  border-radius:7px;
+  background:#fff;
+  cursor:pointer;
+  font-size:14px;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .2s;
+}
+.memo-action-btn:active{transform:scale(.85)}
+.memo-action-btn.check{color:var(--swufe-blue)}
+.memo-action-btn.del{color:#e74c3c}
+.memo-item.arrived .memo-action-btn.check{background:var(--swufe-blue);color:#fff;border-color:var(--swufe-blue)}
+.memo-empty{text-align:center;padding:24px 12px;color:var(--text-light);font-size:13px}
+
+/* ========== 官网链接 & 新生材料 ========== */
+.resources-section{margin-top:14px}
+.resources-card{
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  border:1px solid var(--border-soft);
+  overflow:hidden;
+}
+.resources-header{
+  padding:15px 18px;
+  background:linear-gradient(90deg, var(--card) 0%, var(--swufe-blue-soft) 200%);
+  border-bottom:1px solid var(--border-soft);
+  display:flex;align-items:center;gap:10px;
+}
+.resources-icon{
+  width:34px;height:34px;
+  border-radius:9px;
+  background:linear-gradient(135deg, var(--swufe-blue), var(--swufe-blue-light));
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;flex-shrink:0;
+  box-shadow:0 3px 8px rgba(0,90,160,.2);
+}
+.resources-title{font-size:15px;font-weight:600;color:var(--text)}
+.resources-sub{font-size:11px;color:var(--text-light);margin-top:1px}
+.resources-body{padding:14px 16px}
+.resources-block{margin-bottom:16px}
+.resources-block:last-child{margin-bottom:0}
+.resources-block-title{
+  font-size:12px;
+  font-weight:600;
+  color:var(--swufe-blue);
+  margin-bottom:8px;
+  display:flex;align-items:center;gap:6px;
+  padding-bottom:6px;
+  border-bottom:1px dashed var(--border-soft);
+}
+.resources-block-title::before{
+  content:'';
+  width:3px;height:12px;
+  background:var(--swufe-blue);
+  border-radius:2px;
+}
+.resources-list{display:flex;flex-direction:column;gap:6px}
+.res-link{
+  display:flex;
+  align-items:flex-start;
+  gap:8px;
+  padding:9px 10px;
+  background:var(--bg-paper);
+  border:1px solid var(--border-soft);
+  border-radius:var(--radius-sm);
+  text-decoration:none;
+  color:var(--text);
+  transition:all .2s;
+  font-size:13px;
+  line-height:1.5;
+}
+.res-link:hover{
+  background:var(--swufe-blue-soft);
+  border-color:var(--swufe-blue-light);
+  color:var(--swufe-blue);
+  transform:translateX(2px);
+}
+.res-link-icon{
+  font-size:14px;flex-shrink:0;margin-top:1px;
+}
+.res-link-text{flex:1;min-width:0}
+.res-link-text strong{font-weight:600}
+.res-link-text small{display:block;font-size:11px;color:var(--text-light);margin-top:2px;font-weight:400}
+.res-link-arrow{color:var(--text-light);font-size:12px;flex-shrink:0}
+.res-link:hover .res-link-arrow{color:var(--swufe-blue)}
+.res-tag{
+  display:inline-block;
+  font-size:10px;
+  padding:1px 6px;
+  border-radius:8px;
+  background:var(--swufe-gold-soft);
+  color:#8A6A24;
+  font-weight:500;
+  margin-left:4px;
+  vertical-align:middle;
+}
+
+/* ========== 底部操作栏 ========== */
+.footer-bar{
+  position:fixed;
+  bottom:0;left:0;right:0;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(10px);
+  border-top:1px solid var(--border);
+  padding:12px 16px;
+  display:flex;
+  gap:10px;
+  z-index:100;
+  box-shadow:0 -4px 16px rgba(0,0,0,.06);
+  max-width:820px;
+  margin:0 auto;
+}
+.footer-btn{
+  flex:1;
+  padding:13px;
+  border:none;
+  border-radius:var(--radius-sm);
+  font-size:14px;
+  font-weight:600;
+  cursor:pointer;
+  transition:all .2s;
+  font-family:inherit;
+  letter-spacing:.5px;
+}
+.btn-clear{
+  background:var(--swufe-blue-soft);
+  color:var(--swufe-blue-deep);
+  border:1px solid rgba(0,90,160,.2);
+}
+.btn-clear:active{transform:scale(.97)}
+.btn-export{
+  background:linear-gradient(135deg, var(--swufe-blue), var(--swufe-blue-light));
+  color:#fff;
+  box-shadow:0 4px 12px rgba(0,90,160,.3);
+}
+.btn-export:active{transform:scale(.97)}
+
+/* ========== Toast ========== */
+.toast{
+  position:fixed;
+  top:50%;left:50%;
+  transform:translate(-50%,-50%) scale(.9);
+  background:rgba(26,43,60,.92);
+  color:#fff;
+  padding:14px 28px;
+  border-radius:var(--radius-sm);
+  font-size:14px;
+  z-index:1000;
+  opacity:0;
+  transition:all .3s;
+  pointer-events:none;
+  box-shadow:0 8px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
+
+/* ========== 页脚 ========== */
+.page-footer{
+  text-align:center;
+  padding:20px 16px 10px;
+  color:var(--text-light);
+  font-size:11px;
+  line-height:1.8;
+}
+.page-footer .motto{
+  color:var(--swufe-blue);
+  font-weight:600;
+  letter-spacing:6px;
+  font-size:13px;
+  margin-bottom:6px;
+}
+.page-footer .crest-mini{width:22px;height:22px;vertical-align:middle;margin-right:4px;opacity:.7}
+
+/* ========== 响应式 ========== */
+@media(max-width:480px){
+  body{font-size:14px}
+  .header-main h1{font-size:18px}
+  .header-motto{display:none}
+  .header-top{padding-left:64px}
+  .brand-text{font-size:10px}
+  .ring-wrap{width:80px;height:80px}
+  .ring-percent{font-size:17px}
+  .stat-num{font-size:17px}
+  .cat-header{padding:13px 14px}
+  .cat-icon{width:30px;height:30px;font-size:14px}
+  .sidebar{width:260px}
+}
+
+/* 进入动画 */
+.category,.info-card,.progress-card,.toolbar{animation:fadeUp .4s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.category:nth-child(2){animation-delay:.05s}
+.category:nth-child(3){animation-delay:.1s}
+.category:nth-child(4){animation-delay:.15s}
+.category:nth-child(5){animation-delay:.2s}
+</style>
+</head>
+<body>
+
+<!-- ============ 侧边目录 ============ -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <img class="sidebar-crest" src="https://aka.doubaocdn.com/s/dwSlpGVYYo" alt="西南财经大学校徽">
+    <h2>开学物品清单</h2>
+    <p>目录导航 · 快速跳转</p>
+  </div>
+  <div class="sidebar-body" id="sidebarBody"></div>
+  <div class="sidebar-footer">西南财经大学 · 2026级新生</div>
+</aside>
+
+<!-- 汉堡菜单按钮 -->
+<button class="sidebar-toggle" id="sidebarToggle" aria-label="打开目录">
+  <span></span><span></span><span></span>
+</button>
+
+<!-- ============ 顶部标题栏 ============ -->
+<header class="header">
+  <div class="header-top">
+    <div class="header-brand">
+    <img class="crest" src="https://aka.doubaocdn.com/s/dwSlpGVYYo" alt="西南财经大学校徽">
+      <span class="brand-text">SOUTHWESTERN UNIVERSITY OF FINANCE AND ECONOMICS</span>
+    </div>
+    <div class="header-motto">严谨 · 勤俭 · 求实 · 开拓</div>
+  </div>
+
+  <div class="header-main">
+    <img class="crest-large" src="https://aka.doubaocdn.com/s/dwSlpGVYYo" alt="西南财经大学校徽">
+    <h1>大一新生开学物品清单</h1>
+    <div class="sub">西南财经大学 · 2026级</div>
+    <div class="route">
+      <span>深圳</span>
+      <span class="route-arrow">→</span>
+      <span>成都 · 柳林校区</span>
+    </div>
+    <div class="date-row">
+      <span class="today-date" id="todayDate"></span>
+      <span class="countdown" id="countdown">距离开学 -- 天</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 通知栏 ============ -->
+<div class="notice-bar">
+  <span>📌</span>
+  <span><strong>新生提示：</strong>宿舍床铺尺寸 <strong>0.88m × 2.0m</strong>；游泳为体育必修课；宿舍工作日 24:00 / 周末 00:30 断电。<strong>档案切勿拆封！小电器谨慎携带！</strong></span>
+</div>
+
+<!-- ============ 主容器 ============ -->
+<div class="container">
+
+  <!-- 信息卡片 -->
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>📍 快递地址 <span class="label">点击复制</span></h3>
+      <div class="address-box" id="addressBox">
+        <span class="copy-icon">复制</span>
+        四川省成都市温江区柳台大道555号<br>
+        西南财经大学柳林校区菜鸟驿站<br>
+        邮编：611130
+      </div>
+    </div>
+    <div class="info-card gold">
+      <h3>⚠️ 重要提醒</h3>
+      <div class="reminders">
+        <div class="reminder-item">
+          <div class="reminder-icon">🛏</div>
+          <div>床铺尺寸 <strong>0.88m × 2.0m</strong>，购买床品请认准 0.9m 规格</div>
+        </div>
+        <div class="reminder-item">
+          <div class="reminder-icon">🏊</div>
+          <div>西财 <strong>游泳为体育必修课</strong>，请提前准备泳衣泳裤</div>
+        </div>
+        <div class="reminder-item">
+          <div class="reminder-icon">💡</div>
+          <div>宿舍断电：<strong>工作日 24:00 / 周末 00:30</strong>，建议备充电式台灯</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 进度统计 -->
+  <div class="progress-section">
+    <div class="progress-card">
+      <div class="progress-row">
+        <div class="ring-wrap">
+          <svg class="ring-svg" width="96" height="96" viewBox="0 0 96 96">
+            <defs>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#003D6E"/>
+                <stop offset="100%" stop-color="#1E7BB8"/>
+              </linearGradient>
+            </defs>
+            <circle class="ring-bg" cx="48" cy="48" r="40"/>
+            <circle class="ring-fg" id="ringFg" cx="48" cy="48" r="40" stroke-dasharray="251.33" stroke-dashoffset="251.33"/>
+          </svg>
+          <div class="ring-text">
+            <div class="ring-percent" id="ringPercent">0%</div>
+            <div class="ring-label">完成进度</div>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat-item">
+            <div class="stat-num" id="statTotal">0</div>
+            <div class="stat-label">总物品</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num done" id="statDone">0</div>
+            <div class="stat-label">已准备</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num left" id="statLeft">0</div>
+            <div class="stat-label">剩余</div>
+          </div>
+        </div>
+      </div>
+      <div class="celebrate" id="celebrate">🎉 所有物品已准备就绪，安心出发！西财欢迎你！</div>
+    </div>
+  </div>
+
+  <!-- 筛选工具栏 -->
+  <div class="toolbar">
+    <div class="toolbar-label">状态筛选</div>
+    <div class="toolbar-row" id="statusFilter">
+      <span class="chip active" data-status="all">全部</span>
+      <span class="chip" data-status="undone">未完成</span>
+      <span class="chip" data-status="done">已完成</span>
+    </div>
+    <div class="toolbar-label">优先级筛选</div>
+    <div class="toolbar-row" id="prioFilter">
+      <span class="chip active" data-prio="all">全部</span>
+      <span class="chip prio-high" data-prio="高">高优先级</span>
+      <span class="chip prio-mid" data-prio="中">中优先级</span>
+      <span class="chip prio-low" data-prio="低">低优先级</span>
+    </div>
+  </div>
+
+  <!-- 分类清单 -->
+  <div class="checklist" id="checklist"></div>
+
+  <!-- 网购到货备忘录 -->
+  <div class="memo-section">
+    <div class="memo-card" id="memoCard">
+      <div class="memo-header" id="memoHeader">
+        <div class="memo-icon">📝</div>
+        <div>
+          <div class="memo-title">网购到货备忘录</div>
+          <div class="memo-sub">记录网购物品 · 跟踪到货状态</div>
+        </div>
+        <div class="memo-count" id="memoCount">0 条</div>
+        <div class="memo-arrow"></div>
+      </div>
+      <div class="memo-body">
+        <div class="memo-form">
+          <div class="memo-form-row">
+            <input class="memo-input name" id="memoName" placeholder="物品名称（如：被套、台灯）">
+            <select class="memo-select" id="memoPlatform">
+              <option value="">购物平台</option>
+              <option value="淘宝">淘宝</option>
+              <option value="京东">京东</option>
+              <option value="拼多多">拼多多</option>
+              <option value="天猫">天猫</option>
+              <option value="抖音">抖音商城</option>
+              <option value="其他">其他</option>
+            </select>
+          </div>
+          <div class="memo-form-row">
+            <input class="memo-input date" id="memoDate" type="date">
+            <select class="memo-select" id="memoStatus">
+              <option value="pending">待收货</option>
+              <option value="done">已到货</option>
+            </select>
+          </div>
+          <div class="memo-form-row">
+            <input class="memo-input note" id="memoNote" placeholder="备注：取件码 / 订单号 / 数量等">
+          </div>
+          <button class="memo-add-btn" id="memoAdd">+ 添加备忘记录</button>
+        </div>
+        <div class="memo-list" id="memoList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 官网链接 & 新生材料 -->
+  <div class="resources-section">
+    <div class="resources-card">
+      <div class="resources-header">
+        <div class="resources-icon">🔗</div>
+        <div>
+          <div class="resources-title">西财官方资源</div>
+          <div class="resources-sub">官网链接 · 26级新生相关材料</div>
+        </div>
+      </div>
+      <div class="resources-body">
+        <div class="resources-block">
+          <div class="resources-block-title">官方网站</div>
+          <div class="resources-list">
+            <a class="res-link" href="https://www.swufe.edu.cn" target="_blank" rel="noopener">
+              <span class="res-link-icon">🏛</span>
+              <div class="res-link-text"><strong>西南财经大学官网</strong><small>学校主页 · 校园新闻 · 通知公告</small></div>
+              <span class="res-link-arrow">→</span>
+            </a>
+            <a class="res-link" href="https://www.swufe.edu.cn/index/tzgg.htm" target="_blank" rel="noopener">
+              <span class="res-link-icon">📢</span>
+              <div class="res-link-text"><strong>通知公告</strong><small>学校官方通知 · 开学安排 · 放假时间</small></div>
+              <span class="res-link-arrow">→</span>
+            </a>
+            <a class="res-link" href="https://jwc.swufe.edu.cn" target="_blank" rel="noopener">
+              <span class="res-link-icon">📚</span>
+              <div class="res-link-text"><strong>教务处</strong><small>选课 · 成绩 · 培养方案</small></div>
+              <span class="res-link-arrow">→</span>
+            </a>
+            <a class="res-link" href="https://www.swufe.edu.cn/xywh/xx.htm" target="_blank" rel="noopener">
+              <span class="res-link-icon">🎓</span>
+              <div class="res-link-text"><strong>校训 · 校徽 · 校色</strong><small>严谨 · 勤俭 · 求实 · 开拓</small></div>
+              <span class="res-link-arrow">→</span>
+            </a>
+            <a class="res-link" href="https://gis.swufe.edu.cn/" target="_blank" rel="noopener">
+              <span class="res-link-icon">🗺</span>
+              <div class="res-link-text"><strong>校园地图</strong><small>柳林校区 · 光华校区导航</small></div>
+              <span class="res-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="resources-block">
+          <div class="resources-block-title">26级本科新生材料 <span class="res-tag">官方发布</span></div>
+          <div class="resources-list">
+            <a class="res-link" href="https://www.swufe.edu.cn/info/1050/50072.htm" target="_blank" rel="noopener">
+              <span class="res-link-icon">📅</span>
+              <div class="res-link-text">
+                <strong>2026年暑期放假及下学期开学安排 <span class="res-tag">7月3日发布</span></strong>
+                <small>8月31日–9月1日新生报到 · 9月1–4日入学教育 · 9月5日正式行课</small>
+              </div>
+              <span class="res-link-arrow">→</span>
+            </a>
+            <a class="res-link" href="https://www.swufe.edu.cn/info/1050/50362.htm" target="_blank" rel="noopener">
+              <span class="res-link-icon">🍚</span>
+              <div class="res-link-text">
+                <strong>2026年暑假后勤服务信息 <span class="res-tag">7月15日发布</span></strong>
+                <small>食堂开放 · 宿舍维修 · 后勤保障安排</small>
+              </div>
+              <span class="res-link-arrow">→</span>
+            </a>
+            <a class="res-link" href="https://cwc.swufe.edu.cn/info/1012/1149.htm" target="_blank" rel="noopener">
+              <span class="res-link-icon">💰</span>
+              <div class="res-link-text">
+                <strong>2026–2027学年收费公示表 <span class="res-tag">学费标准</span></strong>
+                <small>本科 5760–6240元/年 · 体检费 · 医保费等</small>
+              </div>
+              <span class="res-link-arrow">→</span>
+            </a>
+            <a class="res-link" href="https://yz.swufe.edu.cn/info/1101/13251.htm" target="_blank" rel="noopener">
+              <span class="res-link-icon">✉️</span>
+              <div class="res-link-text">
+                <strong>2026级录取通知书发放通知</strong>
+                <small>通知书邮寄 · 新生档案接收 · 党团组织关系转接</small>
+              </div>
+              <span class="res-link-arrow">→</span>
+            </a>
+            <a class="res-link" href="https://www.swufe.edu.cn/index/tzgg.htm" target="_blank" rel="noopener">
+              <span class="res-link-icon">📋</span>
+              <div class="res-link-text">
+                <strong>更多通知公告</strong>
+                <small>新生报到须知 · 军训安排 · 选课指南等持续更新</small>
+              </div>
+              <span class="res-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <div class="page-footer">
+    <div class="motto">严 谨 · 勤 俭 · 求 实 · 开 拓</div>
+    <div>西南财经大学 · 2026级新生开学物品清单</div>
+    <div>数据本地存储 · 刷新不丢失</div>
+  </div>
+</div>
+
+<!-- 底部操作栏 -->
+<div class="footer-bar">
+  <button class="footer-btn btn-clear" id="btnClear">一键清空勾选</button>
+  <button class="footer-btn btn-export" id="btnExport">导出清单</button>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ========== 清单数据 ==========
+const DATA = [
+  {cat:"证件档案类",icon:"📋",items:[
+    {n:"录取通知书",way:"随身携带",prio:"高",reason:"入学报到核心凭证"},
+    {n:"身份证及复印件（多印几张）",way:"随身携带",prio:"高",reason:"办理各类手续必需"},
+    {n:"户口迁移证（如需）",way:"随身携带",prio:"中",reason:"落户办理时效性强"},
+    {n:"户口户主页和本人页（各2张复印件）",way:"随身携带",prio:"高",reason:"部分手续需要"},
+    {n:"团组织关系转接证明",way:"随身携带",prio:"中",reason:"团员档案转入必需"},
+    {n:"近期免冠证件照（1寸/2寸）",way:"随身携带",prio:"高",reason:"多种表格需用"},
+    {n:"5寸证件照（红白蓝都准备，存电子版）",way:"随身携带",prio:"中",reason:"部分登记需要"},
+    {n:"2寸证件照（备用）",way:"随身携带",prio:"低",reason:"可能用到"},
+    {n:"银行卡（学校配套）",way:"随身携带",prio:"高",reason:"学费/生活费用"},
+    {n:"高中档案（密封，不要自己打开！）",way:"随身携带",prio:"高",reason:"不可补办，切勿拆封"},
+    {n:"贫困证明（如需申请助学金）",way:"随身携带",prio:"中",reason:"助学金申请必需"}
+  ]},
+  {cat:"电子设备类",icon:"💻",items:[
+    {n:"手机及充电器",way:"随身携带",prio:"高",reason:"通讯必需"},
+    {n:"笔记本电脑",way:"随身携带",prio:"高",reason:"学习必需"},
+    {n:"移动电源",way:"随身携带",prio:"高",reason:"应对宿舍断电"},
+    {n:"U盘",way:"随身携带",prio:"中",reason:"资料存储"},
+    {n:"耳机",way:"随身携带",prio:"中",reason:"宿舍共用环境"},
+    {n:"插线板（带USB）",way:"到校购买",prio:"中",reason:"体积大，快递易损"},
+    {n:"电风扇/小扇子",way:"随身携带",prio:"中",reason:"成都9月仍较热"},
+    {n:"小电器（卷发棒等）",way:"谨慎携带",prio:"低",reason:"寝室规定严格，怕记处分"},
+    {n:"吹风机",way:"随身携带",prio:"中",reason:"洗漱后使用"}
+  ]},
+  {cat:"衣物类",icon:"👕",items:[
+    {n:"长袖防晒衣",way:"随身携带",prio:"高",reason:"防晒+日常穿搭"},
+    {n:"牛仔裤+舒服的鞋子",way:"随身携带",prio:"高",reason:"报到当天行走较多"},
+    {n:"当季衣物（薄外套/T恤）",way:"随身携带",prio:"高",reason:"成都9月仍较热"},
+    {n:"内衣袜子",way:"随身携带",prio:"高",reason:"换洗必需"},
+    {n:"运动服",way:"随身携带",prio:"高",reason:"军训/体育课需用"},
+    {n:"泳衣泳裤",way:"随身携带",prio:"高",reason:"西财游泳为体育必修课"},
+    {n:"压缩袋（装衣服鞋子）",way:"随身携带",prio:"中",reason:"节省行李空间"},
+    {n:"厚外套/毛衣",way:"寄送",prio:"中",reason:"入冬后才需用，提前邮寄"},
+    {n:"正装一套",way:"到校购买",prio:"低",reason:"偶有正式场合"},
+    {n:"家乡小零食/特产",way:"随身携带",prio:"低",reason:"开学破冰分享，不要太猎奇"}
+  ]},
+  {cat:"床品及尺寸",icon:"🛏",items:[
+    {n:"床单/被套（0.9m规格）",way:"寄送",prio:"高",reason:"体积大，邮寄方便。床铺0.88m×2.0m"},
+    {n:"棉被（冬用）",way:"到校购买",prio:"高",reason:"成都冬季湿冷"},
+    {n:"夏凉被",way:"随身携带",prio:"高",reason:"9月使用"},
+    {n:"枕头",way:"到校购买",prio:"中",reason:"体积大"},
+    {n:"床垫/防潮垫",way:"到校购买",prio:"高",reason:"成都湿度高，需防潮"}
+  ]},
+  {cat:"生活用品类",icon:"🧴",items:[
+    {n:"洗漱用品（牙刷毛巾等）",way:"随身携带",prio:"高",reason:"当晚即需用"},
+    {n:"沐浴露/洗发水/护发素",way:"随身携带",prio:"高",reason:"洗浴必需"},
+    {n:"洗衣液/衣架",way:"到校购买",prio:"中",reason:"笨重易购"},
+    {n:"水杯/餐具",way:"到校购买",prio:"中",reason:"笨重"},
+    {n:"雨伞",way:"随身携带",prio:"高",reason:"成都多雨"},
+    {n:"台灯（充电式）",way:"到校购买",prio:"高",reason:"应对断电"},
+    {n:"收纳箱",way:"到校购买",prio:"低",reason:"体积大"},
+    {n:"驱蚊花露水",way:"随身携带",prio:"中",reason:"成都蚊虫较多"},
+    {n:"酒精免洗手液",way:"随身携带",prio:"中",reason:"公共用品卫生"},
+    {n:"卫生巾/纸巾湿巾",way:"随身携带",prio:"中",reason:"随时需要"},
+    {n:"梳子/卷发棒",way:"随身携带",prio:"低",reason:"有牌子要求自带"},
+    {n:"护肤品（面膜/修复类）",way:"随身携带",prio:"中",reason:"防水土不服"}
+  ]},
+  {cat:"成都特供（防潮防晒）",icon:"☀",items:[
+    {n:"防晒霜（SPF50+，50ml至少两瓶）",way:"随身携带",prio:"高",reason:"军训/日常防晒"},
+    {n:"防晒喷雾",way:"随身携带",prio:"中",reason:"补涂方便"},
+    {n:"除湿盒/除湿袋",way:"到校购买",prio:"高",reason:"成都湿度高"},
+    {n:"鞋子除臭球",way:"到校购买",prio:"中",reason:"防潮防霉"},
+    {n:"防潮密封袋",way:"到校购买",prio:"中",reason:"保护衣物证件"},
+    {n:"唇膏/保湿乳",way:"随身携带",prio:"中",reason:"成都湿冷伤皮肤"}
+  ]},
+  {cat:"军训用品",icon:"🎖",items:[
+    {n:"厚鞋垫（2-3双）",way:"随身携带",prio:"高",reason:"缓解久站疲劳"},
+    {n:"透气运动袜（多双）",way:"随身携带",prio:"高",reason:"每日换洗"},
+    {n:"纯棉吸汗袜子",way:"随身携带",prio:"中",reason:"吸汗防臭"},
+    {n:"有足弓支撑的鞋垫",way:"随身携带",prio:"中",reason:"久站不累脚"},
+    {n:"防晒用品（50ml至少两瓶）",way:"随身携带",prio:"高",reason:"军训大量出汗需补涂"},
+    {n:"大容量水壶",way:"到校购买",prio:"高",reason:"补水必需"},
+    {n:"创可贴/防磨贴",way:"随身携带",prio:"中",reason:"应急处理"},
+    {n:"便携湿巾/纸巾",way:"随身携带",prio:"中",reason:"清洁方便"},
+    {n:"丝袜（军训服里可套）",way:"随身携带",prio:"中",reason:"军训服不舒服可用"},
+    {n:"纯棉小背心",way:"随身携带",prio:"中",reason:"穿在军训服里面吸汗"},
+    {n:"一次性内裤",way:"随身携带",prio:"中",reason:"方便换洗"},
+    {n:"驱蚊用品（花露水/防蚊贴）",way:"随身携带",prio:"中",reason:"军训场地蚊子多"}
+  ]},
+  {cat:"药品类",icon:"💊",items:[
+    {n:"感冒药/退烧药",way:"随身携带",prio:"高",reason:"气候不适易感冒"},
+    {n:"肠胃药",way:"随身携带",prio:"高",reason:"饮食不适应对"},
+    {n:"创可贴/碘伏",way:"随身携带",prio:"中",reason:"外伤应急"},
+    {n:"防中暑药品（藿香正气水）",way:"随身携带",prio:"高",reason:"军训防中暑"},
+    {n:"个人常用药",way:"随身携带",prio:"高",reason:"不可中断"},
+    {n:"润喉糖",way:"随身携带",prio:"中",reason:"军训喊口号护嗓"}
+  ]},
+  {cat:"随身双肩包（报到当天）",icon:"🎒",items:[
+    {n:"遮阳伞（小折伞）",way:"随身携带",prio:"高",reason:"遮阳挡雨都方便"},
+    {n:"电风扇+小扇子",way:"随身携带",prio:"中",reason:"怕热必备，防没电"},
+    {n:"充电宝",way:"随身携带",prio:"高",reason:"保持手机畅通"},
+    {n:"零整现金",way:"随身携带",prio:"中",reason:"报到当天可能需要"},
+    {n:"驱蚊花露水",way:"随身携带",prio:"中",reason:"怕蚊子必备"},
+    {n:"卫生巾/纸巾湿巾",way:"随身携带",prio:"中",reason:"随时需要"},
+    {n:"口红/粉饼/防晒（便于补妆）",way:"随身携带",prio:"低",reason:"学生会/学院有拍照环节"},
+    {n:"酒精免洗手液",way:"随身携带",prio:"中",reason:"公共用品卫生"},
+    {n:"笔（报到时用）",way:"随身携带",prio:"高",reason:"报到时需签字填表"},
+    {n:"所有证件放文件袋",way:"随身携带",prio:"高",reason:"统一存放，省得行李翻找"}
+  ]}
+];
+
+const STORAGE_KEY = "swufe-checklist-2026";
+let state = {checked:{}, notes:{}, memo:[], filterStatus:"all", filterPrio:"all"};
+
+function loadState(){
+  try{
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    state.checked = saved.checked || {};
+    state.notes = saved.notes || {};
+    state.memo = saved.memo || [];
+  }catch(e){state.checked={};state.notes={};state.memo=[]}
+}
+function saveState(){
+  localStorage.setItem(STORAGE_KEY, JSON.stringify({checked:state.checked,notes:state.notes,memo:state.memo}));
+}
+function itemId(ci,ii){return `item-${ci}-${ii}`}
+
+function getFilteredItems(){
+  let result = [];
+  DATA.forEach((cat,ci)=>{
+    cat.items.forEach((it,ii)=>{
+      const id = itemId(ci,ii);
+      const done = !!state.checked[id];
+      let pass = true;
+      if(state.filterStatus==="undone" && done) pass=false;
+      if(state.filterStatus==="done" && !done) pass=false;
+      if(state.filterPrio!=="all" && it.prio!==state.filterPrio) pass=false;
+      if(pass) result.push({cat:cat.cat,catIdx:ci,itemIdx:ii,item:it,id,done});
+    });
+  });
+  return result;
+}
+
+function getAllStats(){
+  let total=0,done=0;
+  DATA.forEach((cat,ci)=>{
+    cat.items.forEach((it,ii)=>{
+      total++;
+      if(state.checked[itemId(ci,ii)]) done++;
+    });
+  });
+  return {total,done,left:total-done,percent:total?Math.round(done/total*100):0};
+}
+
+function render(){
+  const list = document.getElementById("checklist");
+  const filtered = getFilteredItems();
+  const catsToShow = {};
+  filtered.forEach(f=>{
+    if(!catsToShow[f.catIdx]) catsToShow[f.catIdx]=[];
+    catsToShow[f.catIdx].push(f);
+  });
+
+  let html = "";
+  DATA.forEach((cat,ci)=>{
+    const items = catsToShow[ci] || [];
+    if(state.filterStatus!=="all" || state.filterPrio!=="all"){
+      if(items.length===0) return;
+    }
+    let doneCount=0,totalCount=cat.items.length;
+    cat.items.forEach((it,ii)=>{
+      if(state.checked[itemId(ci,ii)]) doneCount++;
+    });
+    const allDone = doneCount===totalCount;
+    const openClass = items.length>0 ? "open" : "";
+
+    html += `<div class="category ${openClass}" data-cat="${ci}">
+      <div class="cat-header">
+        <div class="cat-left">
+          <div class="cat-icon">${cat.icon||"📦"}</div>
+          <div>
+            <div class="cat-name">${cat.cat}</div>
+            <div class="cat-sub">${totalCount} 项物品</div>
+          </div>
+        </div>
+        <div class="cat-right">
+          <div class="cat-progress-text">${doneCount}/${totalCount}</div>
+          <div class="cat-count ${allDone?'all-done':''}">${allDone?'✓':(doneCount+'/'+totalCount)}</div>
+          <div class="cat-arrow"></div>
+        </div>
+      </div>
+      <div class="cat-body">
+        <div class="items-list">`;
+    if(items.length===0){
+      html += `<div class="empty-filter show">该筛选下无物品</div>`;
+    }else{
+      items.forEach(f=>{
+        const it = f.item;
+        const wayClass = it.way==="随身携带"?"tag-carry":(it.way==="到校购买"?"tag-buy":(it.way==="谨慎携带"?"tag-caution":"tag-ship"));
+        const prioClass = it.prio==="高"?"tag-high":(it.prio==="中"?"tag-mid":"tag-low");
+        const noteVal = state.notes[f.id] || "";
+        html += `<div class="item ${f.done?'completed':''}" data-id="${f.id}">
+          <div class="checkbox" data-id="${f.id}"></div>
+          <div class="item-content">
+            <div class="item-name">${it.n}</div>
+            <div class="item-meta">
+              <span class="tag ${wayClass}">▸ ${it.way}</span>
+              <span class="tag ${prioClass}">${it.prio}优先级</span>
+            </div>
+            <div class="item-reason">${it.reason}</div>
+            <input class="item-note" data-id="${f.id}" placeholder="备注：品牌 / 数量 / 补充说明" value="${escapeHtml(noteVal)}">
+          </div>
+        </div>`;
+      });
+    }
+    html += `</div></div></div>`;
+  });
+  list.innerHTML = html;
+  bindItemEvents();
+  updateStats();
+}
+
+function escapeHtml(s){return (s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]))}
+
+function bindItemEvents(){
+  document.querySelectorAll(".checkbox").forEach(cb=>{
+    cb.addEventListener("click",()=>{
+      const id = cb.dataset.id;
+      state.checked[id] = !state.checked[id];
+      if(!state.checked[id]) delete state.checked[id];
+      saveState();
+      const item = cb.closest(".item");
+      item.classList.toggle("completed");
+      const catEl = cb.closest(".category");
+      updateCatCount(catEl);
+      updateStats();
+      renderSidebar();
+    });
+  });
+  document.querySelectorAll(".item-note").forEach(input=>{
+    input.addEventListener("input",()=>{
+      state.notes[input.dataset.id] = input.value;
+      saveState();
+    });
+  });
+  document.querySelectorAll(".cat-header").forEach(h=>{
+    h.addEventListener("click",()=>{
+      h.parentElement.classList.toggle("open");
+    });
+  });
+}
+
+function updateCatCount(catEl){
+  if(!catEl) return;
+  const ci = catEl.dataset.cat;
+  let done=0,total=DATA[ci].items.length;
+  DATA[ci].items.forEach((it,ii)=>{
+    if(state.checked[itemId(ci,ii)]) done++;
+  });
+  const allDone = done===total;
+  const countEl = catEl.querySelector(".cat-count");
+  const textEl = catEl.querySelector(".cat-progress-text");
+  textEl.textContent = `${done}/${total}`;
+  countEl.textContent = allDone ? "✓" : (done+"/"+total);
+  countEl.classList.toggle("all-done", allDone);
+}
+
+function updateStats(){
+  const s = getAllStats();
+  document.getElementById("statTotal").textContent = s.total;
+  document.getElementById("statDone").textContent = s.done;
+  document.getElementById("statLeft").textContent = s.left;
+  document.getElementById("ringPercent").textContent = s.percent+"%";
+  const circumference = 2*Math.PI*40;
+  const offset = circumference - (s.percent/100)*circumference;
+  document.getElementById("ringFg").style.strokeDashoffset = offset;
+  const celebrate = document.getElementById("celebrate");
+  if(s.percent===100 && s.total>0){
+    celebrate.classList.add("show");
+  }else{
+    celebrate.classList.remove("show");
+  }
+}
+
+function bindFilters(){
+  document.querySelectorAll("#statusFilter .chip").forEach(c=>{
+    c.addEventListener("click",()=>{
+      document.querySelectorAll("#statusFilter .chip").forEach(x=>x.classList.remove("active"));
+      c.classList.add("active");
+      state.filterStatus = c.dataset.status;
+      render();
+    });
+  });
+  document.querySelectorAll("#prioFilter .chip").forEach(c=>{
+    c.addEventListener("click",()=>{
+      document.querySelectorAll("#prioFilter .chip").forEach(x=>x.classList.remove("active"));
+      c.classList.add("active");
+      state.filterPrio = c.dataset.prio;
+      render();
+    });
+  });
+}
+
+function bindAddress(){
+  const box = document.getElementById("addressBox");
+  box.addEventListener("click",()=>{
+    const text = "四川省成都市温江区柳台大道555号西南财经大学柳林校区菜鸟驿站，邮编611130";
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(()=>{
+        box.classList.add("copied");
+        setTimeout(()=>box.classList.remove("copied"),1800);
+      }).catch(()=>fallbackCopy(box,text));
+    }else{
+      fallbackCopy(box,text);
+    }
+  });
+}
+function fallbackCopy(box,text){
+  const ta=document.createElement("textarea");
+  ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy");box.classList.add("copied");setTimeout(()=>box.classList.remove("copied"),1800)}catch(e){}
+  document.body.removeChild(ta);
+}
+
+function bindClear(){
+  document.getElementById("btnClear").addEventListener("click",()=>{
+    if(confirm("确定要清空所有勾选状态吗？此操作不可撤销。")){
+      state.checked={};
+      saveState();
+      render();
+      showToast("已清空所有勾选");
+    }
+  });
+}
+
+function bindExport(){
+  document.getElementById("btnExport").addEventListener("click",()=>{
+    const now = new Date().toLocaleDateString("zh-CN");
+    let text = "═════════════════════════════\n";
+    text += "  西南财经大学 · 大一新生开学物品清单\n";
+    text += "  深圳 → 成都 · 2026级新生\n";
+    text += "  生成日期：" + now + "\n";
+    text += "═════════════════════════════\n\n";
+    let totalDone=0,totalAll=0;
+    DATA.forEach((cat,ci)=>{
+      let done=0;
+      text += `【${cat.cat}】\n`;
+      cat.items.forEach((it,ii)=>{
+        totalAll++;
+        const id = itemId(ci,ii);
+        const check = state.checked[id]?"[✓]":"[ ]";
+        if(state.checked[id]) {done++;totalDone++;}
+        const note = state.notes[id]?`（${state.notes[id]}）`:"";
+        text += `  ${check} ${it.n} | ${it.way} | ${it.prio}优先级${note}\n`;
+      });
+      text += `  完成：${done}/${cat.items.length}\n\n`;
+    });
+    text += `───────────────────────────\n`;
+    text += `总进度：${totalDone}/${totalAll}（${totalAll?Math.round(totalDone/totalAll*100):0}%）\n\n`;
+    text += `快递地址：四川省成都市温江区柳台大道555号\n`;
+    text += `西南财经大学柳林校区菜鸟驿站 邮编611130\n\n`;
+    if(state.memo.length>0){
+      text += `═════════════════════════════\n`;
+      text += `  网购到货备忘录（${state.memo.length} 条）\n`;
+      text += `═════════════════════════════\n`;
+      state.memo.forEach(m=>{
+        const st = m.status==='done'?'[✓已到货]':'[待收货]';
+        text += `  ${st} ${m.name}`;
+        if(m.platform) text += ` | ${m.platform}`;
+        if(m.date) text += ` | ${m.date}`;
+        if(m.note) text += ` | ${m.note}`;
+        text += `\n`;
+      });
+      text += `\n`;
+    }
+    text += `校训：严谨 · 勤俭 · 求实 · 开拓`;
+    const blob = new Blob([text],{type:"text/plain;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "西财开学清单.txt";
+    a.click();
+    URL.revokeObjectURL(a.href);
+    showToast("清单已导出");
+  });
+}
+
+function showToast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  setTimeout(()=>t.classList.remove("show"),1600);
+}
+
+function initDate(){
+  const now = new Date();
+  document.getElementById("todayDate").textContent = now.toLocaleDateString("zh-CN",{year:"numeric",month:"long",day:"numeric"});
+  const cd = document.getElementById("countdown");
+  cd.textContent = "8月31日–9月1日报到";
+}
+
+// ========== 侧边目录 ==========
+let sidebarOpen = false;
+function openSidebar(){
+  sidebarOpen = true;
+  document.getElementById("sidebar").classList.add("open");
+  document.getElementById("sidebarOverlay").classList.add("show");
+  document.getElementById("sidebarToggle").classList.add("active");
+  document.getElementById("sidebarToggle").setAttribute("aria-label","关闭目录");
+}
+function closeSidebar(){
+  sidebarOpen = false;
+  document.getElementById("sidebar").classList.remove("open");
+  document.getElementById("sidebarOverlay").classList.remove("show");
+  document.getElementById("sidebarToggle").classList.remove("active");
+  document.getElementById("sidebarToggle").setAttribute("aria-label","打开目录");
+}
+function toggleSidebar(){sidebarOpen?closeSidebar():openSidebar()}
+
+function renderSidebar(){
+  const body = document.getElementById("sidebarBody");
+  let html = "";
+  html += `<div class="sidebar-section-title">分类导航</div>`;
+  DATA.forEach((cat,ci)=>{
+    let doneCount=0;
+    cat.items.forEach((it,ii)=>{if(state.checked[itemId(ci,ii)])doneCount++;});
+    const allDone = doneCount===cat.items.length;
+    html += `<div class="sidebar-cat" data-cat="${ci}">
+      <div class="sidebar-cat-icon">${cat.icon||"📦"}</div>
+      <div class="sidebar-cat-text">${cat.cat}</div>
+      <div class="sidebar-cat-progress ${allDone?'done':''}">${allDone?'✓':(doneCount+'/'+cat.items.length)}</div>
+    </div>`;
+  });
+  html += `<div class="sidebar-section-title">全部物品</div>`;
+  DATA.forEach((cat,ci)=>{
+    cat.items.forEach((it,ii)=>{
+      const id = itemId(ci,ii);
+      const done = !!state.checked[id];
+      html += `<div class="sidebar-item ${done?'done':''}" data-cat="${ci}">
+        <div class="dot"></div>
+        <div>${it.n}</div>
+      </div>`;
+    });
+  });
+  body.innerHTML = html;
+  bindSidebarEvents();
+}
+
+function bindSidebarEvents(){
+  document.querySelectorAll(".sidebar-cat").forEach(el=>{
+    el.addEventListener("click",()=>{
+      const ci = el.dataset.cat;
+      const target = document.querySelector(`.category[data-cat="${ci}"]`);
+      if(target){
+        target.classList.add("open");
+        setTimeout(()=>{
+          target.scrollIntoView({behavior:"smooth",block:"start"});
+        },50);
+        closeSidebar();
+      }
+    });
+  });
+  document.querySelectorAll(".sidebar-item").forEach(el=>{
+    el.addEventListener("click",()=>{
+      const ci = el.dataset.cat;
+      const target = document.querySelector(`.category[data-cat="${ci}"]`);
+      if(target){
+        target.classList.add("open");
+        setTimeout(()=>{
+          target.scrollIntoView({behavior:"smooth",block:"start"});
+        },50);
+        closeSidebar();
+      }
+    });
+  });
+}
+
+// ========== 网购到货备忘录 ==========
+function renderMemo(){
+  const list = document.getElementById("memoList");
+  const count = document.getElementById("memoCount");
+  count.textContent = state.memo.length + " 条";
+  if(state.memo.length===0){
+    list.innerHTML = '<div class="memo-empty">暂无记录，添加第一条网购备忘吧 ✍️</div>';
+    return;
+  }
+  const sorted = [...state.memo].sort((a,b)=>{
+    if(a.status!==b.status) return a.status==="done"?1:-1;
+    return (a.date||"").localeCompare(b.date||"");
+  });
+  list.innerHTML = sorted.map(m=>`
+    <div class="memo-item ${m.status==='done'?'arrived':''}" data-id="${m.id}">
+      <div class="memo-item-content">
+        <div class="memo-item-name">${escapeHtml(m.name)}</div>
+        <div class="memo-item-meta">
+          ${m.platform?`<span class="memo-item-platform">${escapeHtml(m.platform)}</span>`:''}
+          ${m.date?`<span class="memo-item-date">📅 ${m.date}</span>`:''}
+          <span class="memo-item-status ${m.status}">${m.status==='done'?'✓ 已到货':'待收货'}</span>
+        </div>
+        ${m.note?`<div class="memo-item-note">${escapeHtml(m.note)}</div>`:''}
+      </div>
+      <div class="memo-item-actions">
+        <button class="memo-action-btn check" data-id="${m.id}" data-act="toggle" title="切换到货状态">${m.status==='done'?'↩':'✓'}</button>
+        <button class="memo-action-btn del" data-id="${m.id}" data-act="del" title="删除">✕</button>
+      </div>
+    </div>
+  `).join("");
+  bindMemoItemEvents();
+}
+function bindMemoItemEvents(){
+  document.querySelectorAll(".memo-action-btn").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      const id = btn.dataset.id;
+      const act = btn.dataset.act;
+      if(act==="toggle"){
+        const m = state.memo.find(x=>x.id===id);
+        if(m){m.status = m.status==="done"?"pending":"done";saveState();renderMemo();}
+      }else if(act==="del"){
+        if(confirm("删除该条记录？")){
+          state.memo = state.memo.filter(x=>x.id!==id);
+          saveState();
+          renderMemo();
+        }
+      }
+    });
+  });
+}
+function bindMemo(){
+  document.getElementById("memoAdd").addEventListener("click",()=>{
+    const name = document.getElementById("memoName").value.trim();
+    if(!name){showToast("请输入物品名称");return;}
+    const platform = document.getElementById("memoPlatform").value;
+    const date = document.getElementById("memoDate").value;
+    const status = document.getElementById("memoStatus").value;
+    const note = document.getElementById("memoNote").value.trim();
+    state.memo.push({id:"memo-"+Date.now(),name,platform,date,status,note});
+    saveState();
+    renderMemo();
+    document.getElementById("memoName").value="";
+    document.getElementById("memoPlatform").value="";
+    document.getElementById("memoDate").value="";
+    document.getElementById("memoStatus").value="pending";
+    document.getElementById("memoNote").value="";
+    showToast("已添加备忘记录");
+  });
+  document.getElementById("memoHeader").addEventListener("click",()=>{
+    document.getElementById("memoCard").classList.toggle("collapsed");
+  });
+}
+
+loadState();
+bindFilters();
+bindAddress();
+bindClear();
+bindExport();
+bindMemo();
+initDate();
+
+// 绑定侧边栏
+document.getElementById("sidebarToggle").addEventListener("click",toggleSidebar);
+document.getElementById("sidebarOverlay").addEventListener("click",closeSidebar);
+document.addEventListener("keydown",e=>{if(e.key==="Escape" && sidebarOpen)closeSidebar()});
+
+render();
+renderMemo();
+renderSidebar();
+</script>
+</body>
+</html>
